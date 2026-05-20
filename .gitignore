@@ -1,0 +1,6 @@
+# 敏感配置，绝对不提交
+.zshrc.secret
+.gitconfig.local
+
+# macOS
+.DS_Store

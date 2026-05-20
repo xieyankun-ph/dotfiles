@@ -1,0 +1,32 @@
+[user]
+	name = 谢炎昆
+
+[pull]
+	rebase = true
+
+[alias]
+    st = status -s
+    ci = commit
+    l = log --oneline --decorate -12 --color
+    ll = log --oneline --decorate --color --graph
+    lc = log --graph --color
+    co = checkout
+    br = branch
+    mg = merge --log=9999
+    d = difftool
+
+[color]
+    ui = true
+    diff = true
+    status = true
+    branch = true
+    interactive = true
+
+[core]
+	excludesfile = ~/.gitignore_global
+
+[commit]
+	template = ~/.stCommitMsg
+
+[include]
+	path = ~/.gitconfig.local
